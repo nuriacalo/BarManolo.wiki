@@ -1,4 +1,4 @@
-[Portada](url)
+[Portada](https://github.com/nuriacalo/BarManolo/wiki)
 
 [Explicación aplicación](url)
 
