@@ -1,6 +1,7 @@
 # Bar Manolo
 ## Tu bar de confianza!
-<img width="1024" height="1024" alt="manolo" src="https://github.com/user-attachments/assets/4757e642-1a91-4ea9-becd-df478ffcbc08" />
+<img width="50" height="50" alt="manoloBar" src="https://github.com/user-attachments/assets/1bbd83f9-0235-410d-aad6-21d79d994571" />
+
 
 Versión: 1.0
 
