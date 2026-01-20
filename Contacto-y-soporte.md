@@ -1,4 +1,4 @@
-<img width="32" height="32" src="https://img.icons8.com/windows/32/technical-support-wearing-glasses.png" alt="technical-support-wearing-glasses"/> #Contacto y Soporte
+# Contacto y Soporte ![Contacto y soporte](https://img.icons8.com/nolan/64/online-support.png) 
 
 <img width="30" height="30" src="https://img.icons8.com/bubbles/100/new-post.png" alt="new-post"/> Correo electrónico: nuriacalomosquera@gmail.com
 
