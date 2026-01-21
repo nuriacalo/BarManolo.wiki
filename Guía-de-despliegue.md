@@ -42,7 +42,7 @@ Este comando verificará que todas las dependencias necesarias estén instaladas
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone <URL_DE_TU_REPOSITORIO>
+git clone <https://github.com/nuriacalo/BarManolo>
 cd BarManolo
 ```
 
@@ -100,47 +100,6 @@ flutter build apk
 ```
 
 El APK se generará en: `build/app/outputs/flutter-apk/app-release.apk`
-
-**APK optimizado por arquitectura**:
-```bash
-flutter build apk --split-per-abi
-```
-
-Esto genera APKs más pequeños para cada arquitectura en:
-- `app-armeabi-v7a-release.apk` (32-bit ARM)
-- `app-arm64-v8a-release.apk` (64-bit ARM)
-- `app-x86_64-release.apk` (64-bit Intel)
-
-#### 4. Generar App Bundle (recomendado para Google Play)
-
-```bash
-flutter build appbundle
-```
-
-El archivo se generará en: `build/app/outputs/bundle/release/app-release.aab`
-
-#### 5. Instalar APK en Dispositivo
-
-```bash
-flutter install
-```
-
-### Configuración de Firma (para Producción)
-
-1. Crear un keystore:
-```bash
-keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
-```
-
-2. Crear el archivo `android/key.properties`:
-```properties
-storePassword=<tu-password>
-keyPassword=<tu-password>
-keyAlias=upload
-storeFile=<ruta-a-tu-keystore>
-```
-
-3. Configurar `android/app/build.gradle` para usar el keystore (ya debería estar configurado).
 
 ---
 
@@ -205,14 +164,6 @@ flutter run -d <device-id>
 flutter build ios --release
 ```
 
-#### 8. Subir a App Store Connect
-
-1. Abrir Xcode
-2. Product > Archive
-3. Una vez completado, Window > Organizer
-4. Seleccionar el archivo y pulsar "Distribute App"
-5. Seguir el asistente para subir a App Store Connect
-
 ---
 
 ## Despliegue en Web
@@ -238,46 +189,6 @@ flutter build web
 
 Los archivos se generarán en: `build/web/`
 
-#### 3. Desplegar en Servidor Web
-
-**Opción 1: Firebase Hosting**
-
-```bash
-# Instalar Firebase CLI
-npm install -g firebase-tools
-
-# Inicializar Firebase
-firebase init hosting
-
-# Desplegar
-firebase deploy --only hosting
-```
-
-**Opción 2: GitHub Pages**
-
-```bash
-# Copiar archivos build/web a tu repositorio gh-pages
-git checkout -b gh-pages
-cp -r build/web/* .
-git add .
-git commit -m "Deploy to GitHub Pages"
-git push origin gh-pages
-```
-
-**Opción 3: Servidor propio**
-
-Copiar el contenido de `build/web/` a tu servidor web (Apache, Nginx, etc.)
-
-#### 4. Probar Localmente
-
-```bash
-# Usando servidor HTTP de Python
-cd build/web
-python3 -m http.server 8000
-```
-
-Abrir en navegador: `http://localhost:8000`
-
 ---
 
 ## Despliegue en Windows
@@ -295,46 +206,19 @@ Abrir en navegador: `http://localhost:8000`
 flutter config --enable-windows-desktop
 ```
 
-#### 2. Crear Proyecto Windows (si no existe)
-
-```bash
-flutter create --platforms=windows .
-```
-
-#### 3. Ejecutar en Modo Debug
+#### 2. Ejecutar en Modo Debug
 
 ```bash
 flutter run -d windows
 ```
 
-#### 4. Compilar para Producción
+#### 3. Compilar para Producción
 
 ```bash
 flutter build windows
 ```
 
 Los archivos se generarán en: `build/windows/runner/Release/`
-
-#### 5. Crear Instalador
-
-**Usando Inno Setup**:
-
-1. Descargar e instalar Inno Setup
-2. Crear un script `.iss` para tu aplicación
-3. Compilar el instalador
-
-**Script básico de ejemplo**:
-```iss
-[Setup]
-AppName=Bar Manolo
-AppVersion=1.0
-DefaultDirName={pf}\BarManolo
-OutputDir=installer
-OutputBaseFilename=BarManoloSetup
-
-[Files]
-Source: "build\windows\runner\Release\*"; DestDir: "{app}"; Flags: recursesubdirs
-```
 
 ---
 
@@ -353,36 +237,19 @@ Source: "build\windows\runner\Release\*"; DestDir: "{app}"; Flags: recursesubdir
 flutter config --enable-macos-desktop
 ```
 
-#### 2. Crear Proyecto macOS (si no existe)
-
-```bash
-flutter create --platforms=macos .
-```
-
-#### 3. Ejecutar en Modo Debug
+#### 2. Ejecutar en Modo Debug
 
 ```bash
 flutter run -d macos
 ```
 
-#### 4. Compilar para Producción
+#### 3. Compilar para Producción
 
 ```bash
 flutter build macos
 ```
 
 La aplicación se generará en: `build/macos/Build/Products/Release/bar_manolo.app`
-
-#### 5. Crear DMG para Distribución
-
-```bash
-# Crear carpeta temporal
-mkdir -p build/dmg
-cp -r build/macos/Build/Products/Release/bar_manolo.app build/dmg/
-
-# Crear DMG
-hdiutil create -volname "Bar Manolo" -srcfolder build/dmg -ov -format UDZO build/BarManolo.dmg
-```
 
 ---
 
@@ -395,58 +262,25 @@ hdiutil create -volname "Bar Manolo" -srcfolder build/dmg -ov -format UDZO build
 
 ### Pasos para Despliegue
 
-#### 1. Instalar Dependencias
-
-**Ubuntu/Debian**:
-```bash
-sudo apt-get install clang cmake ninja-build pkg-config libgtk-3-dev
-```
-
-**Fedora/RHEL**:
-```bash
-sudo dnf install clang cmake ninja-build gtk3-devel
-```
-
-#### 2. Habilitar Soporte Linux
+#### 1. Habilitar Soporte Linux
 
 ```bash
 flutter config --enable-linux-desktop
 ```
 
-#### 3. Crear Proyecto Linux (si no existe)
-
-```bash
-flutter create --platforms=linux .
-```
-
-#### 4. Ejecutar en Modo Debug
+#### 2. Ejecutar en Modo Debug
 
 ```bash
 flutter run -d linux
 ```
 
-#### 5. Compilar para Producción
+#### 3. Compilar para Producción
 
 ```bash
 flutter build linux
 ```
 
 Los archivos se generarán en: `build/linux/x64/release/bundle/`
-
-#### 6. Crear Paquete AppImage
-
-```bash
-# Descargar appimagetool
-wget https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage
-chmod +x appimagetool-x86_64.AppImage
-
-# Crear estructura AppDir
-mkdir -p AppDir/usr/bin
-cp -r build/linux/x64/release/bundle/* AppDir/usr/bin/
-
-# Crear AppImage
-./appimagetool-x86_64.AppImage AppDir BarManolo.AppImage
-```
 
 ---
 
@@ -480,13 +314,6 @@ pod install
 cd ..
 ```
 
-### Error de Permisos en Linux
-
-**Solución**:
-```bash
-sudo chmod -R 755 build/
-```
-
 ### Compilación Lenta
 
 **Solución**:
@@ -499,17 +326,6 @@ flutter pub upgrade
 
 # Usar modo release
 flutter run --release
-```
-
-### Errores de Red durante flutter pub get
-
-**Solución**:
-```bash
-# Usar mirror de Flutter (en China, por ejemplo)
-export PUB_HOSTED_URL=https://pub.flutter-io.cn
-export FLUTTER_STORAGE_BASE_URL=https://storage.flutter-io.cn
-
-flutter pub get
 ```
 
 ---
