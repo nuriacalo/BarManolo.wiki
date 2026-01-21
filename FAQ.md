@@ -1,10 +1,10 @@
-# Preguntas Frecuentes
+# ❓ Preguntas Frecuentes
 
 Respuestas a las dudas más comunes sobre el uso y funcionamiento de Bar Manolo.
 
 ---
 
-## Gestión de Pedidos
+## 🛒 Gestión de Pedidos
 
 <details>
 <summary><strong>¿Puedo modificar un pedido ya creado?</strong></summary>
@@ -54,7 +54,7 @@ Recomendamos eliminar los pedidos únicamente cuando la mesa haya sido cobrada o
 
 ---
 
-## Aspectos Técnicos
+## ⚙️ Aspectos Técnicos
 
 <details>
 <summary><strong>¿Qué pasa si introduzco un número de mesa inválido?</strong></summary>
@@ -89,7 +89,7 @@ Si no se cumplen, aparecerá un mensaje de error impidiendo guardar el pedido.
 
 ---
 
-## Dispositivos y Otros
+## 📱 Dispositivos y Otros
 
 <details>
 <summary><strong>¿Puedo usar la aplicación en tablet?</strong></summary>
