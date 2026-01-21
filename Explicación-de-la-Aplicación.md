@@ -24,7 +24,7 @@ Es el centro de control de la aplicación. Aquí tendrás una visión global del
 | **Crear Nuevo** | Botón `(+)` | Inicia el proceso de un nuevo pedido. |
 
 <div align="center">
-<img width="335" height="719" alt="Captura de pantalla 2026-01-21 a las 22 35 53" src="https://github.com/user-attachments/assets/19fef5c0-979d-4b71-abef-2eba5be87109" />
+<img width="200" height="419" alt="Captura de pantalla 2026-01-21 a las 22 35 53" src="https://github.com/user-attachments/assets/19fef5c0-979d-4b71-abef-2eba5be87109" />
   <br>
   <em>Vista de la Pantalla Principal</em>
 </div>
