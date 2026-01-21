@@ -24,7 +24,7 @@ Es el centro de control de la aplicación. Aquí tendrás una visión global del
 | **Crear Nuevo** | Botón `(+)` | Inicia el proceso de un nuevo pedido. |
 
 <div align="center">
-<img width="335" height="719" alt="Captura de pantalla 2026-01-21 a las 22 35 53" src="https://github.com/user-attachments/assets/d4b2016f-1971-4374-872b-273a8dcc457b" />
+  <img src="https://github.com/user-attachments/assets/10d38fd3-352c-41a2-b12a-b5551b277578" alt="Pantalla Principal" width="200"/>
   <br>
   <em>Vista de la Pantalla Principal</em>
 </div>
@@ -40,7 +40,7 @@ El proceso de alta de pedidos está diseñado para ser rápido y sin errores.
 1.  Pulsa el **botón flotante (+)** en la pantalla principal.
 2.  Introduce el **Número de Mesa**.
 3.  Pulsa **"Añadir Producto"** para ir al catálogo.
-4.  Selecciona lo que el cliente desea (ver sección siguiente).
+4.  Selecciona lo que el cliente desea.
 5.  Revisa el **resumen provisional** (productos y total).
 6.  Pulsa **"Guardar"** para confirmar.
 
@@ -81,9 +81,7 @@ Antes de cobrar o servir, es útil revisar el detalle completo.
 ### Información en Pantalla
 
 1.  **Encabezado:** Número de mesa bien visible.
-2.  **Desglose de Productos:**
-    * Imagen y Nombre.
-    * `Cantidad` × `Precio Unitario` = **Subtotal**.
+2.  **Desglose de Productos:** Imagen, Nombre, Cantidad y Subtotal.
 3.  **Total Final:** La suma de todos los conceptos.
 
 ### ¿Cuándo usar esta vista?
@@ -101,23 +99,11 @@ Antes de cobrar o servir, es útil revisar el detalle completo.
 2.  **Desliza el dedo hacia la izquierda** sobre la tarjeta del pedido.
 3.  Verás un fondo rojo con un icono de papelera.
 4.  **Suelta** el dedo para confirmar.
-5.  Un mensaje (Snackbar) confirmará la acción.
 
 > **⚠️ IMPORTANTE**
 > * Esta acción **NO se puede deshacer**.
-> * El pedido se borrará permanentemente de la base de datos.
-> * Elimina solo los pedidos que ya hayan sido cobrados o cancelados por el cliente.
-
----
-
-## 6. Consejos de Uso
-
-### ⚡ Buenas Prácticas y Atajos
-
-* **Validación visual:** Acostúmbrate a revisar el total en el resumen provisional antes de guardar.
-* **Rapidez:** El gesto de deslizar es mucho más rápido que entrar al detalle para borrar. Úsalo en horas punta.
-* **Ayuda:** Si no sabes qué hace un botón, mantén el dedo pulsado sobre él para ver un **Tooltip** de ayuda.
-* **Orden:** Intenta mantener la lista de pedidos limpia, eliminando las mesas que ya han pagado.
+> * El pedido se borrará permanentemente.
+> * Elimina solo los pedidos que ya hayan sido cobrados.
 
 ---
 
