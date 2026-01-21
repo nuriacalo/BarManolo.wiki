@@ -1,26 +1,46 @@
-# Bar Manolo
-<img width="300" height="300" alt="manolo" src="https://github.com/user-attachments/assets/10d38fd3-352c-41a2-b12a-b5551b277578" />
+<div align="center">
+  
+# 🍺 Bar Manolo
 
-## Tu bar de confianza!
+<img src="https://github.com/user-attachments/assets/10d38fd3-352c-41a2-b12a-b5551b277578" width="250" alt="Logo Bar Manolo"/>
 
-### Datos de interés:
+### ¡Tu bar de confianza!
 
-**Versión:** 1.0.0
-**Fecha:** Enero de 2026
-**Desarrollado por:** Nuria Calo Mosquera
-**Contacto:** nuriacalmosquera@gmail.com
+---
+</div>
+
+## 📋 Ficha Técnica
+
+Información general del proyecto y contacto.
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Versión Actual** | `v1.0.0` |
+| **Fecha de Lanzamiento** | Enero de 2026 |
+| **Desarrollado por** | Nuria Calo Mosquera |
+| **Contacto** | [nuriacalmosquera@gmail.com](mailto:nuriacalmosquera@gmail.com) |
 
 ---
 
-## Índice de Contenidos
+## 📚 Índice de Contenidos
 
-Para navegar por el manual, selecciona una de las siguientes secciones:
+Bienvenido al manual oficial. Selecciona una sección para comenzar:
 
 ### 1. [[Explicación de la Aplicación]]
-Aquí encontrarás cómo realizar pedidos, consultar la carta y pagar.
+Guía paso a paso para aprender a usar la app:
+* Cómo crear pedidos.
+* Gestión de productos.
+* Eliminación y validaciones.
 
 ### 2. [[Preguntas Frecuentes]]
-Solución a dudas comunes y problemas técnicos.
+Solución rápida a dudas comunes:
+* *"¿Cómo recupero un pedido?"*
+* *"¿Necesito internet?"*
 
 ### 3. [[Contacto y Soporte]]
-Información sobre cómo contactar con el desarrollador.
+Canales de ayuda oficial:
+* Reportar errores (bugs).
+* Sugerencias de mejora.
+
+---
+> _Documentación generada para el Módulo de Desarrollo de Interfaces (UD 4)._
