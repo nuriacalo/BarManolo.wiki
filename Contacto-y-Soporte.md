@@ -1,78 +1,49 @@
+# 📞 Contacto y Soporte
 
-# Contacto y Soporte
-
-¿Necesitas ayuda? Aquí encontrarás toda la información para contactar con el equipo de soporte.
-
----
-
-## 📧 Soporte Técnico
-
-Si encuentras algún problema o tienes sugerencias para mejorar la aplicación:
-
-**Email**: nuriacalo@example.com  
-**Horario de atención**: Lunes a Viernes, 9:00 - 18:00 (GMT+1)  
-**Tiempo de respuesta**: 24-48 horas laborables
-
-### ¿Cuándo contactar al soporte?
-
-- 🐛 Has encontrado un error o bug
-- ❓ Tienes dudas sobre el funcionamiento
-- 💡 Quieres sugerir mejoras
-- 🔧 Necesitas ayuda con la instalación
-- 📱 Problemas de compatibilidad con tu dispositivo
+¿Necesitas ayuda con **Bar Manolo**? Estamos aquí para ayudarte a gestionar tu bar sin interrupciones.
 
 ---
 
-## 🐛 Reportar Errores
+## ℹ️ Canales de Atención
 
-Para ayudarnos a resolver el problema rápidamente, por favor incluye en tu mensaje:
+Si tienes dudas sobre la app o sugerencias de mejora, contáctanos a través de nuestros canales oficiales.
 
-### Información Requerida
+| Canal | Detalle | Horario (GMT+1) |
+| :--- | :--- | :--- |
+| **📧 Email** | `nuriacalo@example.com` | Lunes a Viernes |
+| **🕒 Atención** | 9:00 - 18:00 | Respuesta en 24-48h |
+| **🏢 Urgencias** | Soporte Prioritario | Fines de Semana |
 
-1. **Descripción detallada del problema**
-   - ¿Qué estabas intentando hacer?
-   - ¿Qué esperabas que ocurriera?
-   - ¿Qué ocurrió en realidad?
-
-2. **Pasos para reproducir el error**
-   - Lista paso a paso de cómo llegaste al error
-   - Ejemplo:
-     ```
-     1. Abrí la aplicación
-     2. Pulsé en "Crear Pedido"
-     3. Introduje el número de mesa "5"
-     4. La aplicación se cerró inesperadamente
-     ```
-
-3. **Capturas de pantalla** (si es posible)
-   - Muy útiles para problemas visuales
-   - Ayudan a entender el contexto
-
-4. **Información del dispositivo**
-   - Modelo del dispositivo (ej: iPhone 13, Samsung Galaxy S21)
-   - Versión del sistema operativo (ej: iOS 16, Android 12)
-   - Versión de la aplicación (ver en la portada del manual)
-
+### ¿En qué podemos ayudarte?
+* 🐛 **Reportar Bugs:** Si la app se cierra o falla.
+* 🔧 **Instalación:** Ayuda para desplegar en Android/iOS.
+* 💡 **Feedback:** Sugerencias para nuevas funcionalidades.
+* ❓ **Dudas:** Preguntas sobre cómo usar la Carta o los Pedidos.
 
 ---
 
-## 📱 Redes Sociales
+## 🐛 Cómo Reportar un Error (Bug Report)
 
-Síguenos para estar al día de las novedades:
+Para solucionar los problemas rápidamente, necesitamos que nos des detalles técnicos. Por favor, usa la siguiente plantilla cuando nos escribas:
 
-- 🐦 Twitter: @BarManoloApp
-- 📸 Instagram: @barmanolo_app
+### 📋 Plantilla de Reporte
+*(Copia y pega esto en tu email)*
 
----
+> **Dispositivo:** [Ej: Samsung S21 / iPhone 13]
+> **Versión del SO:** [Ej: Android 12 / iOS 15]
+> **Versión de la App:** [Ej: 1.0.0]
+>
+> **Descripción del problema:**
+> [Explica brevemente qué ocurrió]
+>
+> **Pasos para reproducir:**
+> 1. [Paso 1]
+> 2. [Paso 2]
+> 3. [El error ocurre aquí]
 
-## ⭐ Agradecimientos
-
-Gracias por usar Bar Manolo. Tu feedback es fundamental para mejorar la aplicación.
-
-Si la aplicación te resulta útil, considera:
-- ⭐ Darle una estrella en GitHub
-- 📣 Recomendarla a otros profesionales de la hostelería
-- 💬 Compartir tu experiencia de uso
---- 
-
-[⬅ Volver al Índice](Manual-de-Usuario)
+### Ejemplo de un buen reporte:
+```text
+1. Abrí la aplicación en la pantalla de inicio.
+2. Pulsé en "Crear Pedido".
+3. Introduje el número de mesa "5".
+4. Al dar a guardar, la aplicación se cerró inesperadamente.
