@@ -1,5 +1,3 @@
-# Explicación de la Aplicación
-
 Esta guía explica todas las funcionalidades principales de Bar Manolo.
 
 ---
