@@ -41,6 +41,3 @@ Solución rápida a dudas comunes:
 Canales de ayuda oficial:
 * Reportar errores (bugs).
 * Sugerencias de mejora.
-
----
-> _Documentación generada para el Módulo de Desarrollo de Interfaces (UD 4)._
