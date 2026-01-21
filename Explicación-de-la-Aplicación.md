@@ -1,145 +1,124 @@
-# Como funciona BarManoloApp?
+# 📱 Funcionamiento de Bar Manolo
 
-Esta guía explica todas las funcionalidades principales de Bar Manolo.
-
----
-
-## Pantalla Principal
-
-Al abrir la aplicación, se muestra la pantalla principal con:
-
-- **Logo del Bar**: Identificación visual del establecimiento
-- **Lista de Pedidos Activos**: Muestra todos los pedidos actuales con:
-  - Número de mesa
-  - Cantidad total de productos
-  - Precio total del pedido
-
-### Acciones Disponibles
-
-- **Ver detalle**: Pulsa sobre un pedido para ver su información completa
-- **Eliminar pedido**: Desliza un pedido hacia la izquierda para eliminarlo
-- **Crear pedido**: Pulsa el botón flotante (+) para crear uno nuevo
-
-![Pantalla Principal](../assets/manolo.png)
+Esta guía detalla paso a paso cómo utilizar las funcionalidades principales de la aplicación para gestionar el servicio diario.
 
 ---
 
-## Crear un Nuevo Pedido
+## 1. Pantalla Principal
 
-### Pasos para Crear un Pedido
+Es el centro de control de la aplicación. Aquí tendrás una visión global del estado del bar.
 
-1. **Pulsar el botón flotante (+)** en la pantalla principal
-2. **Introducir el número de mesa** (obligatorio, debe ser entre 1-100)
-3. **Pulsar "Añadir Producto"** para seleccionar los productos
-4. **Visualizar el resumen provisional** con los productos y el total
-5. **Guardar el pedido** pulsando el botón "Guardar"
+### 📋 Elementos Visuales
+* **Logo del Bar:** Identificación visual del establecimiento.
+* **Lista de Pedidos Activos:** Tarjetas individuales que muestran:
+    * 🏷️ Número de mesa.
+    * 📦 Cantidad de productos.
+    * 💶 Precio total acumulado.
 
-### Opciones Adicionales
+### 👆 Acciones Disponibles
 
-- **Cancelar**: Descarta el pedido y vuelve a la pantalla principal
-- **Resumen**: Muestra una vista previa detallada antes de guardar
+| Acción | Gesto / Botón | Descripción |
+| :--- | :---: | :--- |
+| **Ver Detalle** | Pulsar | Abre la información completa del pedido. |
+| **Eliminar** | Deslizar ⬅️ | Borra el pedido (Swipe-to-delete). |
+| **Crear Nuevo** | Botón `(+)` | Inicia el proceso de un nuevo pedido. |
 
-### Validaciones
-
-- ✅ El número de mesa es obligatorio
-- ✅ Debe ser un número entre 1 y 100
-- ✅ Debe haber al menos un producto en el pedido
-- ℹ️ Si la mesa ya tiene un pedido, se mostrará un mensaje informativo
-
----
-
-## Seleccionar Productos
-
-En la pantalla de selección de productos puedes ver todos los productos disponibles y añadirlos al pedido.
-
-### Visualización de Productos
-
-Cada producto muestra:
-- 🖼️ Imagen representativa
-- 📝 Nombre del producto
-- 💰 Precio unitario
-- 🔢 Cantidad actual en el pedido
-
-### Añadir/Quitar Productos
-
-- **Botón +**: Incrementa la cantidad del producto en 1 unidad
-- **Botón -**: Disminuye la cantidad del producto en 1 unidad
-- **Cantidad**: Se muestra entre ambos botones
-
-### Confirmar o Cancelar
-
-- **Confirmar**: Guarda los productos seleccionados y vuelve a la pantalla de creación
-- **Cancelar**: Descarta los cambios y vuelve sin guardar
-
-> **💡 Nota**: Si editas un pedido existente, los productos ya seleccionados aparecerán con sus cantidades actuales.
+<div align="center">
+  <img src="../assets/manolo.png" alt="Pantalla Principal" width="300"/>
+  <br>
+  <em>Vista de la Pantalla Principal</em>
+</div>
 
 ---
 
-## Ver Detalle del Pedido
+## 2. Crear un Nuevo Pedido
 
-La vista de detalle muestra toda la información del pedido de forma clara y organizada.
+El proceso de alta de pedidos está diseñado para ser rápido y sin errores.
 
-### Información Mostrada
+### 📝 Pasos a seguir
 
-**Encabezado**:
-- Número de mesa del pedido
+1.  Pulsa el **botón flotante (+)** en la pantalla principal.
+2.  Introduce el **Número de Mesa**.
+3.  Pulsa **"Añadir Producto"** para ir al catálogo.
+4.  Selecciona lo que el cliente desea (ver sección siguiente).
+5.  Revisa el **resumen provisional** (productos y total).
+6.  Pulsa **"Guardar"** para confirmar.
 
-**Lista de Productos**:
-Para cada producto se muestra:
-- Imagen
-- Nombre
-- Cantidad pedida
-- Precio unitario
-- Subtotal (cantidad × precio)
-
-**Total del Pedido**:
-- Suma total de todos los productos
-
-### Uso de esta Pantalla
-
-Esta vista es útil para:
-- ✅ Verificar que el pedido está correcto
-- ✅ Confirmar los productos antes de servir
-- ✅ Revisar el total a cobrar
-- ✅ Mostrar el pedido al cliente si es necesario
+### ✅ Validaciones del Sistema
+El sistema te ayudará a evitar errores comunes:
+* 🔴 **Obligatorio:** No puedes guardar sin número de mesa.
+* 🔢 **Rango:** La mesa debe estar entre la 1 y la 100.
+* 🛒 **Contenido:** Debes añadir al menos un producto.
+* ℹ️ **Duplicados:** Si la mesa ya está ocupada, verás un aviso.
 
 ---
 
-## Eliminar un Pedido
+## 3. Seleccionar Productos
 
-Cuando un pedido ha sido completado o debe cancelarse, puedes eliminarlo fácilmente.
+En esta pantalla gestionas el contenido del pedido.
 
-### Pasos para Eliminar
+### Ficha de Producto
+Cada ítem del catálogo muestra:
+* 🖼️ Imagen y Nombre.
+* 💰 Precio unitario.
+* 🔢 Cantidad seleccionada actualmente.
 
-1. **En la pantalla principal**, localiza el pedido a eliminar
-2. **Desliza el pedido hacia la izquierda**
-3. Aparecerá un fondo rojo con icono de papelera 🗑️
-4. **Suelta** para confirmar la eliminación
-5. Se mostrará un mensaje de confirmación
+### 🎛️ Cómo ajustar cantidades
 
-### ⚠️ Importante
+* **Botón `(+)`**: Añade 1 unidad.
+* **Botón `(-)`**: Resta 1 unidad.
+* **Confirmar**: Guarda la selección y vuelve al resumen.
+* **Cancelar**: Vuelve atrás sin guardar cambios.
 
-- Esta acción **no se puede deshacer**
-- El pedido se eliminará permanentemente
-- Asegúrate de eliminar solo los pedidos ya completados o cancelados
-
----
-
-## Consejos de Uso
-
-### ✅ Buenas Prácticas
-
-1. **Verifica el número de mesa** antes de guardar el pedido
-2. **Revisa el total** en el resumen provisional antes de confirmar
-3. **Usa el detalle** para confirmar con el cliente antes de servir
-4. **Elimina los pedidos** solo cuando estén completados
-
-### ⚡ Atajos Rápidos
-
-- Deslizar para eliminar es más rápido que usar botones
-- Los tooltips en los botones te ayudan a saber qué hace cada uno
-- La validación automática previene errores comunes
+> **💡 Nota:** Si estás editando un pedido que ya existía, los contadores aparecerán con las cantidades que ya habías marcado previamente.
 
 ---
 
-[⬅ Volver al Índice](Manual-de-Usuario)|
+## 4. Ver Detalle del Pedido
+
+Antes de cobrar o servir, es útil revisar el detalle completo.
+
+### Información en Pantalla
+
+1.  **Encabezado:** Número de mesa bien visible.
+2.  **Desglose de Productos:**
+    * Imagen y Nombre.
+    * `Cantidad` × `Precio Unitario` = **Subtotal**.
+3.  **Total Final:** La suma de todos los conceptos.
+
+### ¿Cuándo usar esta vista?
+* ✅ Para verificar la comanda antes de enviarla a cocina.
+* ✅ Para confirmar los productos con el cliente.
+* ✅ Para revisar el importe final a cobrar.
+
+---
+
+## 5. Eliminar un Pedido
+
+### 🗑️ Proceso de Eliminación
+
+1.  Localiza el pedido en la **Pantalla Principal**.
+2.  **Desliza el dedo hacia la izquierda** sobre la tarjeta del pedido.
+3.  Verás un fondo rojo con un icono de papelera.
+4.  **Suelta** el dedo para confirmar.
+5.  Un mensaje (Snackbar) confirmará la acción.
+
+> **⚠️ IMPORTANTE**
+> * Esta acción **NO se puede deshacer**.
+> * El pedido se borrará permanentemente de la base de datos.
+> * Elimina solo los pedidos que ya hayan sido cobrados o cancelados por el cliente.
+
+---
+
+## 6. Consejos de Uso
+
+### ⚡ Buenas Prácticas y Atajos
+
+* **Validación visual:** Acostúmbrate a revisar el total en el resumen provisional antes de guardar.
+* **Rapidez:** El gesto de deslizar es mucho más rápido que entrar al detalle para borrar. Úsalo en horas punta.
+* **Ayuda:** Si no sabes qué hace un botón, mantén el dedo pulsado sobre él para ver un **Tooltip** de ayuda.
+* **Orden:** Intenta mantener la lista de pedidos limpia, eliminando las mesas que ya han pagado.
+
+---
+
+[⬅ Volver al Índice](Manual-de-Usuario)
