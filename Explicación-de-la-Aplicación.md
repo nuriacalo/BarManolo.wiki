@@ -1,3 +1,5 @@
+# Como funciona BarManoloApp?
+
 Esta guía explica todas las funcionalidades principales de Bar Manolo.
 
 ---
