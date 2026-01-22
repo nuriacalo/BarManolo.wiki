@@ -14,7 +14,7 @@ Esta guía detalla cómo compilar y desplegar la aplicación Bar Manolo en las d
 6. [Despliegue en Windows](#despliegue-en-windows)
 7. [Despliegue en macOS](#despliegue-en-macos)
 8. [Despliegue en Linux](#despliegue-en-linux)
-9. [Solución de Problemas](#solución-de-problemas)
+9. [Recursos Adicionales](#recursos-adicionales)
 
 ---
 
