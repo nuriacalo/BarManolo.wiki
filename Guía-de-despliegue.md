@@ -134,15 +134,7 @@ cd ..
 open ios/Runner.xcworkspace
 ```
 
-#### 4. Configurar Firma
-
-En Xcode:
-1. Seleccionar "Runner" en el navegador de proyectos
-2. Ir a "Signing & Capabilities"
-3. Seleccionar tu equipo de desarrollo
-4. Xcode configurará automáticamente el Bundle Identifier
-
-#### 5. Compilar para Simulador
+#### 4. Compilar para Simulador
 
 ```bash
 # Listar simuladores disponibles
@@ -152,13 +144,13 @@ flutter devices
 flutter run
 ```
 
-#### 6. Compilar para Dispositivo Físico
+#### 5. Compilar para Dispositivo Físico
 
 ```bash
 flutter run -d <device-id>
 ```
 
-#### 7. Generar Build para App Store
+#### 6. Generar Build para App Store
 
 ```bash
 flutter build ios --release
@@ -284,51 +276,6 @@ Los archivos se generarán en: `build/linux/x64/release/bundle/`
 
 ---
 
-## Solución de Problemas
-
-### Error: "Unable to locate Android SDK"
-
-**Solución**:
-```bash
-flutter config --android-sdk /ruta/a/android-sdk
-```
-
-### Error de Gradle en Android
-
-**Solución**:
-```bash
-cd android
-./gradlew clean
-cd ..
-flutter clean
-flutter pub get
-```
-
-### Problemas de CocoaPods en iOS
-
-**Solución**:
-```bash
-cd ios
-pod repo update
-pod install
-cd ..
-```
-
-### Compilación Lenta
-
-**Solución**:
-```bash
-# Limpiar caché
-flutter clean
-
-# Actualizar dependencias
-flutter pub upgrade
-
-# Usar modo release
-flutter run --release
-```
-
----
 
 ## Recursos Adicionales
 
