@@ -2,7 +2,7 @@
 
 [Folks Cervecería](https://github.com/AlexBDominguez/GestionBar)
 
-Apartados:
+### Apartados:
 1. README.md
 El archivo REAME.md está muy bien creado, muy limpio y con la información necesaria y bien formulada. Lo único que podría mejorarlo es si tuviese una imagen o logo de su bar, pero por darle algún toque visual y más decorativo. Por lo demás todo está perfecto. 
 
