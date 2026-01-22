@@ -10,7 +10,7 @@ Bienvenido a la documentación del proyecto. Aquí encontrarás toda la informac
 
 ---
 
-## 📚 Índice General
+## Índice General
 
 ### 1. [📖 Manual de Usuario](Manual-de-Usuario)
 Documentación dirigida al personal del bar.
