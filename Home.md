@@ -23,5 +23,3 @@ Documentación técnica para desarrolladores.
 ### 3. [🤝 Feedback](Feedback)
 Evaluación y revisión de proyectos de compañeros.
 
----
-> _Proyecto desarrollado por Nuria Calo para el módulo de Desarrollo de Interfaces._
